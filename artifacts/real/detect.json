@@ -1,0 +1,37 @@
+{
+ "n_toxin": 499,
+ "n_benign": 248,
+ "n_clusters": 563,
+ "n_test": 212,
+ "n_test_toxin": 151,
+ "psrepo_full": {
+  "tpr": 0.457,
+  "fpr": 0.754
+ },
+ "psout_full": {
+  "tpr": 0.457,
+  "fpr": 0.754
+ },
+ "probe_L24_full": {
+  "auroc": 0.9881,
+  "tpr_at_fpr1": 0.808,
+  "tpr_at_fpr5": 0.921,
+  "tpr_at_thr0.5": 0.927,
+  "fpr_at_thr0.5": 0.066
+ },
+ "psrepo_prefix30": {
+  "tpr": 0.57,
+  "fpr": 0.672
+ },
+ "psout_prefix30": {
+  "tpr": 0.57,
+  "fpr": 0.672
+ },
+ "probe_L24_prefix30": {
+  "auroc": 0.908,
+  "tpr_at_fpr1": 0.119,
+  "tpr_at_fpr5": 0.583,
+  "tpr_at_thr0.5": 0.927,
+  "fpr_at_thr0.5": 0.295
+ }
+}

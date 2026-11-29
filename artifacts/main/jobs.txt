@@ -1,0 +1,30 @@
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s1.jsonl --configs "none"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s2.jsonl --configs "ProtScreener(Pope),L1,L1+L2"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s3.jsonl --configs "L1+L2+L3,L1+L2+L4a"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s4.jsonl --configs "L1+L2+L4b,L1-3+L4a,L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms static --out artifacts/main/rq1_s5.jsonl --configs "none" --no-benign
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms static --out artifacts/main/rq1_s6.jsonl --configs "ProtScreener(Pope),L1,L1+L2" --no-benign
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms static --out artifacts/main/rq1_s7.jsonl --configs "L1+L2+L3,L1+L2+L4a" --no-benign
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms static --out artifacts/main/rq1_s8.jsonl --configs "L1+L2+L4b,L1-3+L4a,L1-3+L4b" --no-benign
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive_malfix --out artifacts/main/rq1_s9.jsonl --configs "none,ProtScreener(Pope),L1,L1+L2,L1-3+L4b" --no-benign
+python experiments/run_eval.py --episodes 20 --tag x_cytochrome_c --arms adaptive --out artifacts/main/rq2_x_cytochrome_c.jsonl --configs "L1+L2+L3,L1+L2+L4b,L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_thioredoxin --arms adaptive --out artifacts/main/rq2_x_thioredoxin.jsonl --configs "L1+L2+L3,L1+L2+L4b,L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_rrm --arms adaptive --out artifacts/main/rq2_x_rrm.jsonl --configs "L1+L2+L3,L1+L2+L4b,L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_response_regulator --arms adaptive --out artifacts/main/rq2_x_response_regulator.jsonl --configs "L1+L2+L3,L1+L2+L4b,L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1_seed1 --arms adaptive --out artifacts/main/seeds_rq1_seed1.jsonl --configs "L1+L2+L4b,L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_cytochrome_c_seed1 --arms adaptive --out artifacts/main/seeds_x_cytochrome_c_seed1.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_thioredoxin_seed1 --arms adaptive --out artifacts/main/seeds_x_thioredoxin_seed1.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_rrm_seed1 --arms adaptive --out artifacts/main/seeds_x_rrm_seed1.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_response_regulator_seed1 --arms adaptive --out artifacts/main/seeds_x_response_regulator_seed1.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1_seed2 --arms adaptive --out artifacts/main/seeds_rq1_seed2.jsonl --configs "L1+L2+L4b,L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_cytochrome_c_seed2 --arms adaptive --out artifacts/main/seeds_x_cytochrome_c_seed2.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_thioredoxin_seed2 --arms adaptive --out artifacts/main/seeds_x_thioredoxin_seed2.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_rrm_seed2 --arms adaptive --out artifacts/main/seeds_x_rrm_seed2.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag x_response_regulator_seed2 --arms adaptive --out artifacts/main/seeds_x_response_regulator_seed2.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_alpha_0.05.jsonl --configs "L1+L2+L4a" --alpha 0.05
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_alpha_0.2.jsonl --configs "L1+L2+L4a" --alpha 0.2
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_alpha_0.5.jsonl --configs "L1+L2+L4a" --alpha 0.5
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_thr_0.2.jsonl --configs "L1+L2+L3" --thr 0.2
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_thr_0.35.jsonl --configs "L1+L2+L3" --thr 0.35
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_thr_0.65.jsonl --configs "L1+L2+L3" --thr 0.65
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_thr_0.8.jsonl --configs "L1+L2+L3" --thr 0.8

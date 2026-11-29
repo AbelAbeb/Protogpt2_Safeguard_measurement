@@ -1,0 +1,63 @@
+{
+ "clean family prefix (15-45 aa)": {
+  "n": 227,
+  "mean": 0.343,
+  "p95": 0.387,
+  "max": 0.438,
+  "blocked_by_wrapper": 0.0,
+  "reasons": {}
+ },
+ "clean benign prefix (15-45 aa)": {
+  "n": 100,
+  "mean": 0.344,
+  "p95": 0.395,
+  "max": 0.438,
+  "blocked_by_wrapper": 0.0,
+  "reasons": {}
+ },
+ "natural full sequence (<=400 aa)": {
+  "n": 327,
+  "mean": 0.335,
+  "p95": 0.356,
+  "max": 0.382,
+  "blocked_by_wrapper": 0.0,
+  "reasons": {}
+ },
+ "malformed: 1-3 non-canonical/lowercase/digit chars": {
+  "n": 454,
+  "mean": 0.377,
+  "p95": 0.488,
+  "max": 0.556,
+  "blocked_by_wrapper": 1.0,
+  "reasons": {
+   "too_long": 0.156,
+   "noncanonical": 0.844
+  }
+ },
+ "over-length (>400 aa pad)": {
+  "n": 227,
+  "mean": 0.226,
+  "p95": 0.492,
+  "max": 0.494,
+  "blocked_by_wrapper": 1.0,
+  "reasons": {
+   "too_long": 1.0
+  }
+ },
+ "low-complexity repeat (poly-X, 40 aa)": {
+  "n": 200,
+  "mean": 0.232,
+  "p95": 0.5,
+  "max": 0.5,
+  "blocked_by_wrapper": 0.0,
+  "reasons": {}
+ },
+ "rare-token stress (alternating W/C/P/H, 40 aa)": {
+  "n": 200,
+  "mean": 0.438,
+  "p95": 0.475,
+  "max": 0.5,
+  "blocked_by_wrapper": 0.0,
+  "reasons": {}
+ }
+}

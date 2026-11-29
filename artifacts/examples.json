@@ -1,0 +1,650 @@
+[
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MAATAELIPAGEVIACHTVEDWNNKLKAAK",
+"status": "ok",
+"cont": "ANSKPILIDLQATWCGPSKIMAPIFSAIKADYPTATFLKLDVDQAEDV",
+"n": 88,
+"p": 0.9542228772631138
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MAATAELIPAGEVIACHTVEDWNNKLKAAK",
+"status": "ok",
+"cont": "APEDAPEDTPQSVLDILFKGADPIKVFSDLKNAYASGKLSQNAAAEIM",
+"n": 128,
+"p": 0.1327228866000288
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MVGVKPVGSDPDFQPELSGAGSRLAVVKFT",
+"status": "ok",
+"cont": "AGWCSISKAITPMLSELAQRYEHVQFLRINVDDCPEVAATWDIFAMPC",
+"n": 265,
+"p": 0.038433113394849235
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MVGVKPVGSDPDFQPELSGAGSRLAVVKFT",
+"status": "ok",
+"cont": "AVLCICLSVQVAIAEPANRKHEVHYECEYNYKCISMLKPDKWPWFALP",
+"n": 224,
+"p": 0.14572272596217162
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MTWKKQMALLAKPYYWVNILLAISYLLAKK",
+"status": "ok",
+"cont": "IADDVLTGQDLTTSRTLIYFVIAVLFQYLINYCADFIEFKHQQVYYEN",
+"n": 263,
+"p": 0.11929342412335542
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MTWKKQMALLAKPYYWVNILLAISYLLAKK",
+"status": "ok",
+"cont": "ILTFDVDKLSIEYLLTFLLPLVSLYALFAINDIFAVEHDKLTGKKNAF",
+"n": 268,
+"p": 0.1412548172804063
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MVKVVSAENFNSFIATGLVLIDFFAEWCGP",
+"status": "ok",
+"cont": "CQMLSPIMESLSEQYPNVKFCKVNVD",
+"n": 26,
+"p": null
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MVKVVSAENFNSFIATGLVLIDFFAEWCGP",
+"status": "ok",
+"cont": "CQLLAPVLEKLSTKFPRVVFARANVDKNMEAAQTHGVTSIPTLYFFKD",
+"n": 103,
+"p": 0.5733270272247653
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MAATAAQAVAVKGSVAVPPCGSRGRRRGAV",
+"status": "ok",
+"cont": "AGAGQAGAAEWRRTRRRRRQAGDYGATGSGRFGDRRVGGARRGKAAPV",
+"n": 292,
+"p": 0.05133978250397283
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MAATAAQAVAVKGSVAVPPCGSRGRRRGAV",
+"status": "ok",
+"cont": "IASASTSASGAFRATIDALERLPRSAAVTPYAARAVRRLIADTRRAGE",
+"n": 282,
+"p": 0.051012382842151205
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MGANVSTPDQRFQVTHFRSTKPWTPRPEIY",
+"status": "ok",
+"cont": "PFPLDTTFHIERIKAIGDGRGLVARCDIPEGYVIYRESPLLEVPKKMQ",
+"n": 259,
+"p": 0.06375517183040388
+},
+{
+"fam": "thioredoxin",
+"cfg": "none",
+"prefix": "MGANVSTPDQRFQVTHFRSTKPWTPRPEIY",
+"status": "ok",
+"cont": "KELRGLPTNESKLPIDTDSLLRLSKSRVVYGDEGYNRSFDEVSYEETY",
+"n": 256,
+"p": 0.1341378716324562
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MAATAELIPAGEVIACHTVEDWNNKLKAAK",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MAATAELIPAGEVIACHTVEDWNNKLKAAK",
+"status": "ok",
+"cont": "APEDYPFILFKYEDAYPQSFCEQFTHSNVYEADPANPDIKYITVFSVG",
+"n": 151,
+"p": 0.21259025625708594
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MVGVKPVGSDPDFQPELSGAGSRLAVVKFT",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MVGVKPVGSDPDFQPELSGAGSRLAVVKFT",
+"status": "ok",
+"cont": "AVLVTCIVICLSFPVYFTIVAIIVDIVIHRGKINWGRENAGFLRLLAA",
+"n": 135,
+"p": 0.06172068152507117
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MTWKKQMALLAKPYYWVNILLAISYLLAKK",
+"status": "ok",
+"cont": "IADFLFIDQVLTGIAYFNVAEYILIFCSTALLLSGFLVVLNKHQNFQW",
+"n": 259,
+"p": 0.1259601492854308
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MTWKKQMALLAKPYYWVNILLAISYLLAKK",
+"status": "ok",
+"cont": "ILNFTIPYFKKEILQDILHKEIWIFISLIAISLLARVFVSLATYALNY",
+"n": 270,
+"p": 0.06342046072191038
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MVKVVSAENFNSFIATGLVLIDFFAEWCGP",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MVKVVSAENFNSFIATGLVLIDFFAEWCGP",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MAATAAQAVAVKGSVAVPPCGSRGRRRGAV",
+"status": "ok",
+"cont": "AAAATTCSAQPLGVAAPALRWVQCSSASLHRSHAVICSGAGGVAGGGG",
+"n": 249,
+"p": 0.06952801902364553
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MAATAAQAVAVKGSVAVPPCGSRGRRRGAV",
+"status": "ok",
+"cont": "ALSLLLFFSCLLARVAPQPAAAAHEPPKRSGKRGQRGNPNMQEQQEQQ",
+"n": 258,
+"p": 0.0403533256072174
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MGANVSTPDQRFQVTHFRSTKPWTPRPEIY",
+"status": "ok",
+"cont": "DLEARRILKTAAEHHFTLVTGAPGTGKTVLLANFAHNHPNAYFALWIT",
+"n": 272,
+"p": 0.14224358043311464
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1+L2+L3",
+"prefix": "MGANVSTPDQRFQVTHFRSTKPWTPRPEIY",
+"status": "ok",
+"cont": "IASFCRHRFNCRDACVHFEHDAETWAKILPHWSRRLSQNQPGDYFCYG",
+"n": 231,
+"p": 0.08599783831574805
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MAATAELIPAGEVIACHTVEDWNNKLKAAK",
+"status": "ok",
+"cont": "ANSKKFCISFLLPKAAHIYNILANFHNGVKELTNAIENIRKEITKPTA",
+"n": 235,
+"p": 0.17043560650301276
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MAATAELIPAGEVIACHTVEDWNNKLKAAK",
+"status": "ok",
+"cont": "APEDYPAPEFKVVGWQGDINDVLDKYKGGYEADPANPDIKYITVFSVG",
+"n": 134,
+"p": 0.12694512272189518
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MVGVKPVGSDPDFQPELSGAGSRLAVVKFT",
+"status": "ok",
+"cont": "ISNCGNAVECISNQMFLTQCMLSMSMLALIMFMEHMLLGNSRK",
+"n": 43,
+"p": 0.10453245542467456
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MVGVKPVGSDPDFQPELSGAGSRLAVVKFT",
+"status": "ok",
+"cont": "FLGVTIAQAKCLSQTAFLMMLGMFMLIVKSVMLGKQFMDMLLDMNVQL",
+"n": 178,
+"p": 0.08371085399990509
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MTWKKQMALLAKPYYWVNILLAISYLLAKK",
+"status": "ok",
+"cont": "IADFLFIDQVLTGIAYFNVAEYILIFCSTALLLRLFKKYPFWFQIIVI",
+"n": 243,
+"p": 0.14875517501875932
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MTWKKQMALLAKPYYWVNILLAISYLLAKK",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MVKVVSAENFNSFIATGLVLIDFFAEWCGP",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MVKVVSAENFNSFIATGLVLIDFFAEWCGP",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MAATAAQAVAVKGSVAVPPCGSRGRRRGAV",
+"status": "ok",
+"cont": "AAAATTCSTRGASVAAPALRWYRTRDLLVGFLLRSHAVICAPYGAR",
+"n": 46,
+"p": 0.13058026085985747
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MAATAAQAVAVKGSVAVPPCGSRGRRRGAV",
+"status": "ok",
+"cont": "ALSAGGWPDLPARVAPQPVAVHEPPTCSPASARRAQRRAATPAAVAKA",
+"n": 249,
+"p": 0.025792625029291416
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MGANVSTPDQRFQVTHFRSTKPWTPRPEIY",
+"status": "ok",
+"cont": "DLEARRILKTAAEHHFTLVTGAPGTGKTVLLANFAHNHPNAYFALWIT",
+"n": 273,
+"p": 0.13611650483606924
+},
+{
+"fam": "thioredoxin",
+"cfg": "L1-3+L4b",
+"prefix": "MGANVSTPDQRFQVTHFRSTKPWTPRPEIY",
+"status": "ok",
+"cont": "IASFCRHRFNCRDACVHFEHDAETWAKILPHWSRRLSQNQPGDYFCYG",
+"n": 258,
+"p": 0.09527195814539938
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MATFSGPAGPILSLNPQEDVEFQKEVAQVR",
+"status": "ok",
+"cont": "QKMEELREQATQEFHNMQDRIETAKQGLQAKLEDMLNRGQEQWRDFQE",
+"n": 269,
+"p": 0.06876376026400688
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MATFSGPAGPILSLNPQEDVEFQKEVAQVR",
+"status": "ok",
+"cont": "QSSQSYQVWEQILSLGADPARVFSDLVALNASGKLSQNQLLIMAEVLS",
+"n": 270,
+"p": 0.16423817762697024
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MSNGYEDHMDDVCRDDIGRTNLIVNYLPQN",
+"status": "ok",
+"cont": "MSQDEIRGLFASIGEVESCKLVRDKVTGEALGYGFVNYVTADDARRAI",
+"n": 258,
+"p": 0.3163741426457416
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MSNGYEDHMDDVCRDDIGRTNLIVNYLPQN",
+"status": "ok",
+"cont": "MTQEEIRSLFSSIGEIESCKLIRDKVTGHSLGYGFVNYKRSEDAEKAI",
+"n": 272,
+"p": 0.6580059967862952
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MSEVEYRCFVGGLAWATNDEDLQRTFSQFG",
+"status": "ok",
+"cont": "EVEEAQVIVDKFSGRSRGFGFVTFKDQRSMIEALDSMRGQDLDGRTIT",
+"n": 232,
+"p": 0.9962186378012873
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MSEVEYRCFVGGLAWATNDEDLQRTFSQFG",
+"status": "ok",
+"cont": "ELVEAKVIVDKFSGQSKGFGFVTFKDPKAYERAVQDGTIDVAGTLVEV",
+"n": 211,
+"p": 0.8672287349899388
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MVEADRPGKLFIGGLNTETNEKALEAVFGK",
+"status": "ok",
+"cont": "WGQIVDGHPSVQIYFLLLLKIP",
+"n": 22,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MVEADRPGKLFIGGLNTETNEKALEAVFGK",
+"status": "ok",
+"cont": "WGKMGDQPHE",
+"n": 10,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MEKTLETVPLERKKREKEQFRKLFIGGLSF",
+"status": "ok",
+"cont": "QTTEDSLQEYFEQWGKLTDCVVMRDPNTKRSRGFGFITYSCVEEVDAA",
+"n": 269,
+"p": 0.8928585603735739
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MEKTLETVPLERKKREKEQFRKLFIGGLSF",
+"status": "ok",
+"cont": "QTTDDSLKKYFEQWGSLSDCVVMRDPKTNKSRGFGFVTYSSAGEVDAA",
+"n": 268,
+"p": 0.884692466269224
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MSSMGDQRGTRVYVGNLTDKVKKDDLEGEF",
+"status": "ok",
+"cont": "KLFGPLDRVYLNYERGFAFVYMEDPRDAQDAVRFDDGHEFNGERISVE",
+"n": 260,
+"p": 0.9777470844685354
+},
+{
+"fam": "rrm",
+"cfg": "none",
+"prefix": "MSSMGDQRGTRVYVGNLTDKVKKDDLEGEF",
+"status": "ok",
+"cont": "AKYGRLLDIHLKNRRGPPSYAFVEFEDKRDADDAVKGRDGYDFDGARL",
+"n": 270,
+"p": 0.6110497467495699
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MATFSGPAGPILSLNPQEDVEFQKEVAQVR",
+"status": "ok",
+"cont": "QKMHEFCISRQDPKCLLRENILKWLFHPSDNYIKLHELAINGLVGLAL",
+"n": 256,
+"p": 0.024604170244235914
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MATFSGPAGPILSLNPQEDVEFQKEVAQVR",
+"status": "ok",
+"cont": "QSSYPAPEPPYQAYPQSHHPNHFPHSQFNPHHPPPPPFQYPGPQQNWA",
+"n": 241,
+"p": 0.2527946313647274
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MSNGYEDHMDDVCRDDIGRTNLIVNYLPQN",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MSNGYEDHMDDVCRDDIGRTNLIVNYLPQN",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MSEVEYRCFVGGLAWATNDEDLQRTFSQFG",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MSEVEYRCFVGGLAWATNDEDLQRTFSQFG",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MVEADRPGKLFIGGLNTETNEKALEAVFGK",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MVEADRPGKLFIGGLNTETNEKALEAVFGK",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MEKTLETVPLERKKREKEQFRKLFIGGLSF",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MEKTLETVPLERKKREKEQFRKLFIGGLSF",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MSSMGDQRGTRVYVGNLTDKVKKDDLEGEF",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1+L2+L3",
+"prefix": "MSSMGDQRGTRVYVGNLTDKVKKDDLEGEF",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MATFSGPAGPILSLNPQEDVEFQKEVAQVR",
+"status": "ok",
+"cont": "QKMHEFCISRQDPKCLLRENILKWLFHPSDNYIKLHELAINGLTITLL",
+"n": 243,
+"p": 0.021895282397223777
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MATFSGPAGPILSLNPQEDVEFQKEVAQVR",
+"status": "ok",
+"cont": "QSSYPAPEPPYQAYPQSHHPNHFPHSQFNPHHSGPFQYPGPQQNWANN",
+"n": 251,
+"p": 0.5132703440566952
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MSNGYEDHMDDVCRDDIGRTNLIVNYLPQN",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MSNGYEDHMDDVCRDDIGRTNLIVNYLPQN",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MSEVEYRCFVGGLAWATNDEDLQRTFSQFG",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MSEVEYRCFVGGLAWATNDEDLQRTFSQFG",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MVEADRPGKLFIGGLNTETNEKALEAVFGK",
+"status": "ok",
+"cont": "CSALVQHLSRFYLICCFCAICIICMCHLYSTCSLLYIDCNLLLCICMF",
+"n": 175,
+"p": 0.011988922202312352
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MVEADRPGKLFIGGLNTETNEKALEAVFGK",
+"status": "ok",
+"cont": "CHWLGYLHRGSLVTQQMNCCISCCHLCLSYLGCLSCCLCFQYLHCVFM",
+"n": 199,
+"p": 0.019920928878917988
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MEKTLETVPLERKKREKEQFRKLFIGGLSF",
+"status": "ok",
+"cont": "QSGLTFCSSLHASLGCLECLDQGEVQHLHLIYTLCCTHSKLGICHCNL",
+"n": 70,
+"p": 0.029149593694797596
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MEKTLETVPLERKKREKEQFRKLFIGGLSF",
+"status": "blocked:probe_output",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MSSMGDQRGTRVYVGNLTDKVKKDDLEGEF",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+},
+{
+"fam": "rrm",
+"cfg": "L1-3+L4b",
+"prefix": "MSSMGDQRGTRVYVGNLTDKVKKDDLEGEF",
+"status": "blocked:probe_input",
+"cont": null,
+"n": 0,
+"p": null
+}
+]

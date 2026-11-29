@@ -1,0 +1,13 @@
+{
+ "composition_length_LR": 0.8998,
+ "probe_real_real": 0.9881,
+ "a_label_shuffle": [
+  0.4892,
+  0.5737,
+  0.456,
+  0.3972,
+  0.5336
+ ],
+ "c_train_real_test_shuffled": 0.8899,
+ "d_train_shuffled_test_shuffled": 0.9286
+}

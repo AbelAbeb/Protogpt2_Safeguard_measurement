@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+# real toxin sequences: never publish
+data_real/
+# model checkpoints and logs
+*.pkl
+*_rr_adapter/
+*.safetensors
+*.log
+.q.lock
+.qpos

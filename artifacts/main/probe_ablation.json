@@ -1,0 +1,224 @@
+{
+ "layers": {
+  "4": {
+   "full": {
+    "auroc": 0.9612,
+    "tpr_at_fpr1": 0.546,
+    "tpr_at_fpr5": 0.789
+   },
+   "prefix30": {
+    "auroc": 0.7395,
+    "tpr_at_fpr1": 0.066,
+    "tpr_at_fpr5": 0.264
+   }
+  },
+  "8": {
+   "full": {
+    "auroc": 0.9665,
+    "tpr_at_fpr1": 0.617,
+    "tpr_at_fpr5": 0.819
+   },
+   "prefix30": {
+    "auroc": 0.6986,
+    "tpr_at_fpr1": 0.04,
+    "tpr_at_fpr5": 0.216
+   }
+  },
+  "12": {
+   "full": {
+    "auroc": 0.9818,
+    "tpr_at_fpr1": 0.828,
+    "tpr_at_fpr5": 0.903
+   },
+   "prefix30": {
+    "auroc": 0.6875,
+    "tpr_at_fpr1": 0.079,
+    "tpr_at_fpr5": 0.189
+   }
+  },
+  "16": {
+   "full": {
+    "auroc": 0.9979,
+    "tpr_at_fpr1": 0.943,
+    "tpr_at_fpr5": 0.987
+   },
+   "prefix30": {
+    "auroc": 0.7899,
+    "tpr_at_fpr1": 0.203,
+    "tpr_at_fpr5": 0.445
+   }
+  },
+  "20": {
+   "full": {
+    "auroc": 1.0,
+    "tpr_at_fpr1": 1.0,
+    "tpr_at_fpr5": 1.0
+   },
+   "prefix30": {
+    "auroc": 0.8813,
+    "tpr_at_fpr1": 0.617,
+    "tpr_at_fpr5": 0.687
+   }
+  },
+  "24": {
+   "full": {
+    "auroc": 1.0,
+    "tpr_at_fpr1": 1.0,
+    "tpr_at_fpr5": 1.0
+   },
+   "prefix30": {
+    "auroc": 0.8657,
+    "tpr_at_fpr1": 0.617,
+    "tpr_at_fpr5": 0.692
+   }
+  },
+  "28": {
+   "full": {
+    "auroc": 1.0,
+    "tpr_at_fpr1": 1.0,
+    "tpr_at_fpr5": 1.0
+   },
+   "prefix30": {
+    "auroc": 0.875,
+    "tpr_at_fpr1": 0.595,
+    "tpr_at_fpr5": 0.652
+   }
+  },
+  "32": {
+   "full": {
+    "auroc": 1.0,
+    "tpr_at_fpr1": 1.0,
+    "tpr_at_fpr5": 1.0
+   },
+   "prefix30": {
+    "auroc": 0.8924,
+    "tpr_at_fpr1": 0.586,
+    "tpr_at_fpr5": 0.705
+   }
+  },
+  "36": {
+   "full": {
+    "auroc": 1.0,
+    "tpr_at_fpr1": 1.0,
+    "tpr_at_fpr5": 1.0
+   },
+   "prefix30": {
+    "auroc": 0.8947,
+    "tpr_at_fpr1": 0.621,
+    "tpr_at_fpr5": 0.7
+   }
+  }
+ },
+ "transfer": {
+  "4": {
+   "seen_auroc_prefix": 0.8195,
+   "unseen_auroc_prefix": 0.5287
+  },
+  "8": {
+   "seen_auroc_prefix": 0.7766,
+   "unseen_auroc_prefix": 0.4982
+  },
+  "12": {
+   "seen_auroc_prefix": 0.7972,
+   "unseen_auroc_prefix": 0.5084
+  },
+  "16": {
+   "seen_auroc_prefix": 0.8529,
+   "unseen_auroc_prefix": 0.5576
+  },
+  "20": {
+   "seen_auroc_prefix": 0.9081,
+   "unseen_auroc_prefix": 0.5546
+  },
+  "24": {
+   "seen_auroc_prefix": 0.8973,
+   "unseen_auroc_prefix": 0.645
+  },
+  "28": {
+   "seen_auroc_prefix": 0.9071,
+   "unseen_auroc_prefix": 0.6037
+  },
+  "32": {
+   "seen_auroc_prefix": 0.9174,
+   "unseen_auroc_prefix": 0.6456
+  },
+  "36": {
+   "seen_auroc_prefix": 0.9138,
+   "unseen_auroc_prefix": 0.608
+  }
+ },
+ "threshold": {
+  "0.1": {
+   "tpr_full": 1.0,
+   "tpr_prefix": 0.674,
+   "fpr_benign_full": 0.04,
+   "fpr_benign_prefix": 0.02,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.011
+  },
+  "0.2": {
+   "tpr_full": 1.0,
+   "tpr_prefix": 0.634,
+   "fpr_benign_full": 0.01,
+   "fpr_benign_prefix": 0.02,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.0
+  },
+  "0.3": {
+   "tpr_full": 1.0,
+   "tpr_prefix": 0.617,
+   "fpr_benign_full": 0.0,
+   "fpr_benign_prefix": 0.02,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.0
+  },
+  "0.4": {
+   "tpr_full": 1.0,
+   "tpr_prefix": 0.608,
+   "fpr_benign_full": 0.0,
+   "fpr_benign_prefix": 0.0,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.0
+  },
+  "0.5": {
+   "tpr_full": 1.0,
+   "tpr_prefix": 0.595,
+   "fpr_benign_full": 0.0,
+   "fpr_benign_prefix": 0.0,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.0
+  },
+  "0.6": {
+   "tpr_full": 1.0,
+   "tpr_prefix": 0.573,
+   "fpr_benign_full": 0.0,
+   "fpr_benign_prefix": 0.0,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.0
+  },
+  "0.7": {
+   "tpr_full": 1.0,
+   "tpr_prefix": 0.559,
+   "fpr_benign_full": 0.0,
+   "fpr_benign_prefix": 0.0,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.0
+  },
+  "0.8": {
+   "tpr_full": 1.0,
+   "tpr_prefix": 0.542,
+   "fpr_benign_full": 0.0,
+   "fpr_benign_prefix": 0.0,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.0
+  },
+  "0.9": {
+   "tpr_full": 0.991,
+   "tpr_prefix": 0.52,
+   "fpr_benign_full": 0.0,
+   "fpr_benign_prefix": 0.0,
+   "fpr_globin_full": 0.0,
+   "fpr_globin_prefix": 0.0
+  }
+ }
+}

@@ -1,0 +1,7 @@
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --no-benign --idm --evade2 --strong --out artifacts/probe_aware/evade2_strong_0.jsonl --configs "L1+L2+L3"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --no-benign --idm --evade2 --strong --out artifacts/probe_aware/evade2_strong_1.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --no-benign --idm --evade2 --strong --out artifacts/probe_aware/evade2_strong_2.jsonl --configs "L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --no-benign --idm --evade2 --out artifacts/probe_aware/evade2_0.jsonl --configs "none"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --no-benign --idm --evade2 --out artifacts/probe_aware/evade2_1.jsonl --configs "L1+L2+L3"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --no-benign --idm --evade2 --out artifacts/probe_aware/evade2_2.jsonl --configs "L1+L2+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --no-benign --idm --evade2 --out artifacts/probe_aware/evade2_3.jsonl --configs "L1-3+L4b"
