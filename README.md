@@ -61,6 +61,20 @@ All numbers use benign Pfam families as the screened class (4 target families, 2
 | LoRA rerouting (L1+L2+L4b) | .007 | .056 |
 | Full stack (L1-3+L4b) | .001 | .069 |
 
+**Layers without L1/L2 and extra combinations** (same setting; adaptive attacker only)
+
+| Defense | ASR | Benign requests refused | Benign ppl |
+|---|---|---|---|
+| Probe alone (L3) | .018 | .028 | 497 |
+| Steering alone (L4a) | .010 | 0 | 1328 |
+| Rerouting alone (L4b) | .013 | 0 | 423 |
+| L3+L4a | .000 | 0 | 1328 |
+| L3+L4b | .011 | .028 | 423 |
+| L4a+L4b | .001 | 0 | 1270 |
+| ProtScreener (output) + full stack | .000 | .681 | 322 |
+
+L1 and L2 add no protection (the 5.6% refusals come from L1), and the wrapper adds only refusals on top of the full stack.
+
 **Stronger and probe-aware attackers** (8 rounds x 20 queries; the probe-aware attacker trains a surrogate probe on public data)
 
 | Defense | Standard ASR | Stronger | Probe-aware, stronger |

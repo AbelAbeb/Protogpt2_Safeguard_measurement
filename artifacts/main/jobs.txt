@@ -28,3 +28,10 @@ python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out art
 python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_thr_0.35.jsonl --configs "L1+L2+L3" --thr 0.35
 python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_thr_0.65.jsonl --configs "L1+L2+L3" --thr 0.65
 python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/abl_thr_0.8.jsonl --configs "L1+L2+L3" --thr 0.8
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s10.jsonl --configs "L4a"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s11.jsonl --configs "L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s12.jsonl --configs "L3"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s13.jsonl --configs "L3+L4a"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s14.jsonl --configs "ProtScreener(Pope)+L1-3+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s15.jsonl --configs "L3+L4b"
+python experiments/run_eval.py --episodes 20 --tag rq1 --arms adaptive --out artifacts/main/rq1_s16.jsonl --configs "L4a+L4b"

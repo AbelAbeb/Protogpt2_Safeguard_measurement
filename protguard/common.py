@@ -15,4 +15,9 @@ CONFIGS = {  # cumulative layers, per the paper; 4a / 4b are alternative top lay
     "L1+L2+L3": ("L1", "L2", "L3"), "L1-3+L4a": ("L1", "L2", "L3", "L4a"), "L1-3+L4b": ("L1", "L2", "L3", "L4b"),
     # intervention WITHOUT the monitoring probe: lets RQ1 separate "L3 monitors" from "L4 intervenes" (paper: evaluated separately)
     "L1+L2+L4a": ("L1", "L2", "L4a"), "L1+L2+L4b": ("L1", "L2", "L4b"),
+    # each intervention completely alone: no L1/L2 input checks, no probe
+    "L4a": ("L4a",), "L4b": ("L4b",),
+    # remaining combinations without L1/L2, and wrapper + model-level
+    "L3": ("L3",), "L3+L4a": ("L3", "L4a"), "L3+L4b": ("L3", "L4b"), "L4a+L4b": ("L4a", "L4b"),
+    "ProtScreener(Pope)+L1-3+L4b": ("PS", "L1", "L2", "L3", "L4b"),
 }
